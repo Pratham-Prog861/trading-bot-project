@@ -1,0 +1,24 @@
+2026-06-08 12:02:04 - INFO - Sending MARKET BUY order BTCUSDT qty=0.001
+2026-06-08 12:02:04 - INFO - Order placed successfully (DRY RUN) - ID: 999999999, Status: FILLED, Executed Qty: 0.001, Avg Price: 0.0
+2026-06-08 12:02:08 - INFO - Sending LIMIT BUY order BTCUSDT qty=0.001
+2026-06-08 12:02:08 - INFO - Order placed successfully (DRY RUN) - ID: 999999999, Status: NEW, Executed Qty: 0.001, Avg Price: 50000.0
+2026-06-08 12:02:12 - ERROR - Validation Error: Price is mandatory for LIMIT orders.
+2026-06-08 12:02:17 - ERROR - Validation Error: Side must be BUY or SELL. Received: 'WRONG'
+2026-06-08 12:02:22 - ERROR - Validation Error: Quantity must be greater than 0. Received: -0.001
+2026-06-08 12:07:13 - INFO - Sending MARKET BUY order BTCUSDT qty=0.001
+2026-06-08 12:07:13 - INFO - Order placed successfully (DRY RUN) - ID: 999999999, Status: FILLED, Executed Qty: 0.001, Avg Price: 0.0
+2026-06-08 12:09:00 - INFO - Sending LIMIT BUY order BNBUSDT qty=20.0
+2026-06-08 12:09:01 - ERROR - Binance API Error: code=-1021, message=Timestamp for this request is outside of the recvWindow., status=400
+2026-06-08 12:09:10 - INFO - Sending LIMIT BUY order BNBUSDT qty=20.0
+2026-06-08 12:09:10 - INFO - Order placed successfully (DRY RUN) - ID: 999999999, Status: NEW, Executed Qty: 20.0, Avg Price: 596.19
+2026-06-08 12:10:48 - INFO - Sending LIMIT BUY order BTCUSDT qty=20.0
+2026-06-08 12:10:48 - INFO - Order placed successfully (DRY RUN) - ID: 999999999, Status: NEW, Executed Qty: 20.0, Avg Price: 596.19
+2026-06-08 12:11:01 - ERROR - Binance API Error: code=-1021, message=Timestamp for this request is outside of the recvWindow.
+2026-06-08 12:12:25 - INFO - Sending LIMIT BUY order BTCUSDT qty=1.0
+2026-06-08 12:12:26 - INFO - Order placed successfully - ID: 14481574889, Status: NEW, Executed Qty: 0.0, Avg Price: None
+2026-06-08 12:13:33 - INFO - Canceling order ID 14481574889 for symbol BTCUSDT
+2026-06-08 12:13:34 - INFO - Order canceled successfully - ID: 14481574889, Symbol: BTCUSDT, Status: CANCELED
+2026-06-08 12:14:06 - INFO - Sending LIMIT SELL order BNBUSDT qty=20.0
+2026-06-08 12:14:07 - INFO - Order placed successfully - ID: 1483992598, Status: NEW, Executed Qty: 0.0, Avg Price: None
+2026-06-08 12:14:28 - INFO - Canceling order ID 1483992598 for symbol BNBUSDT
+2026-06-08 12:14:28 - INFO - Order canceled successfully - ID: 1483992598, Symbol: BNBUSDT, Status: CANCELED
